@@ -4,7 +4,7 @@ A low-cost, five-degree-of-freedom desktop robotic arm that simulates real-world
 
 This is an open-source project released under the MIT License.
 
-![Arm render](docs/robotarm_render.PNG)
+![5-DOF arm](docs/5dofarm.png)
 
 ## Status
 Mechanical design complete in SolidWorks, with the full assembly and all parts in `cad/`. Manual-control code and Wokwi simulation are done. Physical build and testing are in progress.
@@ -22,7 +22,7 @@ Mechanical design complete in SolidWorks, with the full assembly and all parts i
 - [`wokwi/`](wokwi/) - Wokwi simulation of the circuit (`diagram.json`)
 - [`images/`](images/) - circuit image
 - [`docs/BOM.pdf`](docs/BOM.pdf) - bill of materials with costs and links
-- [`docs/robotarm_render.PNG`](docs/robotarm_render.PNG) - render of the arm
+- [`docs/5dofarm.png`](docs/5dofarm.png) - image of the arm
 - `LICENSE` - MIT license
 
 ## Hardware
