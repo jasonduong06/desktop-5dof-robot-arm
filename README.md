@@ -27,7 +27,7 @@ Mechanical design complete in SolidWorks, with the full assembly and all parts i
 
 ## Hardware
 - Controller: Arduino Nano on a Nano I/O expansion shield (screw terminals)
-- Servos: MG996R x 2 (shoulder, elbow) and SG90 9g x 3 (base, wrist, gripper)
+- Servos: MG996R x 3 (base, shoulder, elbow) and SG90 9g x 2 (wrist, gripper)
 - Power: separate 5 V servo supply (5 A minimum, up to 6 V if more torque is needed), with the Nano powered over USB and the grounds connected
 - Protection: inline fuse and a 1000 uF capacitor across the servo power rails
 - Structure: 3D printed in PLA
