@@ -18,7 +18,7 @@ Mechanical design complete in SolidWorks. Prototype build and controller code in
 
 ## Repository contents
 - [CAD / STEP file](cad/robot_arm_assembly.STEP) - SolidWorks and STEP files for the arm and gripper
-- [Arm render](docs/robotarm_render.PNG) - render of the arm
+- [Arm render](docs/5dofarm.png) - render of the arm
 - [BOM](docs/BOM.pdf) - bill of materials with costs and links
 - `LICENSE` - MIT license
 <!-- - `electronics/` - wiring diagram -->
